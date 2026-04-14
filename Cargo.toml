@@ -15,5 +15,5 @@ daemonize = "0.4.1"
 kak = { git = "https://github.com/eburghar/kak.rs.git", tag = "v0.1.2" }
 # kak = { path = "../kak" }
 nix = "0.20.0"
-rand = "0.8.3"
+rand = "0.9.3"
 yew-ansi = { git = "https://github.com/eburghar/yew-ansi.git", default-features = false }
